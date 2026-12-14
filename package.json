@@ -50,7 +50,7 @@
     "vitest": "4.1.10"
   },
   "dependencies": {
-    "@noble/ciphers": "2.4.0",
+    "@noble/ciphers": "2.5.0",
     "hash-wasm": "4.12.0"
   }
 }
